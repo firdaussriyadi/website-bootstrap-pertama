@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Website Berita Terkini</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* CSS tambahan untuk efek hover */
+        .nav-link:hover {
+            background-color: #495057;
+            border-radius: 5px;
+        }
+        .card {
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="container-fluid text-dark text-center p-5" style="background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url('https://images.unsplash.com/photo-1495020689067-958852a7765e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80'); background-size: cover; background-position: center;">
+    <h1>Republika Online</h1>
+    <p>Menyajikan Informasi Akurat dan Terpercaya untuk Anda</p>
+</div>
+
+<!-- NAVIGASI - Sekarang pakai <a> supaya bisa diklik -->
+<div class="container-fluid bg-dark text-white p-3" style="background: linear-gradient(rgba(172, 186, 238, 0.7), rgba(127, 144, 238, 0.7))">
+    <div class="container">
+        <a href="#beritaUtama" class="text-white text-decoration-none me-4 nav-link d-inline">Berita Utama</a>
+        <a href="#artikelTerkait" class="text-white text-decoration-none me-4 nav-link d-inline">Artikel Terkait</a>
+    </div>
+</div>
+
+<!-- KONTEN UTAMA -->
+<div class="container mt-5" id="beritaUtama">
+    <!-- GRID 3 KOLOM UNTUK BERITA UTAMA -->
+    <h2 class="mb-4">Berita Utama</h2>
+    <div class="row">
+
+        <!-- Berita 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="https://cdn0-production-images-kly.akamaized.net/mDO2V0c6Bmd_qTISNtp-j19DnWg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/1953444/original/097741300_1519977471-Banner_Gempa_Megathrust.jpg" class="card-img-top" alt="Berita gempa">
+                <div class="card-body">
+                    <h5 class="card-title">Gempa Bumi Guncang Jakarta</h5>
+                    <p class="card-text">Gempa bumi berkekuatan 5.2 SR mengguncang Jakarta hari ini. Getaran dirasakan selama beberapa detik, warga berhamburan keluar rumah.</p>
+                    <a href="#berita1" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalBerita1">Baca Selengkapnya</a>
+                </div>
+                <div class="card-footer text-muted">
+                    <small>10 menit yang lalu • 1.234 views</small>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Berita 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="https://i.ytimg.com/vi/8xxk9xg--Rc/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBQfOP5Wt7F4Re0N_h7_PHxLgCq6g" class="card-img-top" alt="Berita sepak bola">
+                <div class="card-body">
+                    <h5 class="card-title">Timnas Indonesia Menang 3-0</h5>
+                    <p class="card-text">Timnas Indonesia berhasil mengalahkan lawannya dengan skor telak 3-0. Gol dicetak oleh pemain muda berbakat di babak pertama.</p>
+                    <a href="#berita2" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalBerita2">Baca Selengkapnya</a>
+                </div>
+                <div class="card-footer text-muted">
+                    <small>2 jam yang lalu • 5.678 views</small>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Berita 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="https://course-net.com/wp-content/uploads/2023/02/Bootstrap-2.png" class="card-img-top" alt="Berita teknologi">
+                <div class="card-body">
+                    <h5 class="card-title">Bootstrap 5 Makin Populer</h5>
+                    <p class="card-text">Framework CSS Bootstrap 5 semakin banyak digunakan developer Indonesia. Kemudahan dan responsif jadi alasan utama.</p>
+                    <a href="#berita3" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#modalBerita3">Baca Selengkapnya</a>
+                </div>
+                <div class="card-footer text-muted">
+                    <small>5 jam yang lalu • 892 views</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- MODAL UNTUK BERITA 1 -->
+    <div class="modal fade" id="modalBerita1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Gempa Bumi Guncang Jakarta</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://via.placeholder.com/800x400/007bff/ffffff?text=GEMPA+JAKARTA" class="img-fluid mb-3" alt="Gempa Jakarta">
+                    <p><strong>Jakarta, 9 Maret 2026</strong> - Gempa bumi berkekuatan 5.2 Skala Richter mengguncang Jakarta hari ini pukul 14.30 WIB. Pusat gempa berada di 50 km tenggara Jakarta dengan kedalaman 10 km.</p>
+                    <p>Getaran dirasakan selama 5-10 detik di wilayah Jakarta Pusat, Jakarta Selatan, dan Jakarta Barat. Warga berhamburan keluar dari gedung-gedung tinggi. Belum ada laporan korban jiwa, namun beberapa bangunan dilaporkan mengalami kerusakan ringan.</p>
+                    <p>BMKG mengimbau masyarakat untuk tetap tenang dan waspada terhadap gempa susulan. "Ini adalah gempa tektonik akibat aktivitas lempeng Indo-Australia," ujar Kepala BMKG.</p>
+                    <p>Hingga saat ini, lalu lintas di beberapa ruas jalan utama sempat terganggu akibat kepanikan pengendara. Petugas masih melakukan evakuasi di beberapa titik.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- MODAL UNTUK BERITA 2 -->
+    <div class="modal fade" id="modalBerita2" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title">Timnas Indonesia Menang 3-0</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://via.placeholder.com/800x400/28a745/ffffff?text=INDONESIA+VS+MALAYSIA" class="img-fluid mb-3" alt="Timnas Indonesia">
+                    <p><strong>Jakarta, 9 Maret 2026</strong> - Timnas Indonesia berhasil meraih kemenangan telak 3-0 atas Malaysia dalam lanjutan kualifikasi Piala Asia. Pertandingan berlangsung di Stadion Utama Gelora Bung Karno.</p>
+                    <p>Gol pertama dicetak oleh striker muda Indonesia pada menit ke-23 melalui sundulan kepala. Gol kedua terjadi di menit ke-45+2 memanfaatkan kemelut di depan gawang. Gol ketiga dicetak melalui tendangan bebas langsung di menit ke-78.</p>
+                    <p>Pelatih Timnas Indonesia mengapresiasi perjuangan para pemain. "Ini hasil kerja keras tim. Kami akan terus mempertahankan performa ini," ujarnya dalam konferensi pers.</p>
+                    <p>Kemenangan ini membawa Indonesia ke puncak klasemen grup dengan 9 poin dari 3 pertandingan.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- MODAL UNTUK BERITA 3 -->
+    <div class="modal fade" id="modalBerita3" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-warning">
+                    <h5 class="modal-title">Bootstrap 5 Makin Populer</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://via.placeholder.com/800x400/ffc107/000000?text=BOOTSTRAP+5" class="img-fluid mb-3" alt="Bootstrap 5">
+                    <p><strong>Bandung, 9 Maret 2026</strong> - Framework CSS Bootstrap versi 5 semakin populer di kalangan developer Indonesia. Kemudahan penggunaan dan fitur responsif menjadi alasan utama.</p>
+                    <p>Menurut survey yang dilakukan oleh komunitas developer Indonesia, 7 dari 10 developer pemula memilih Bootstrap sebagai framework pertama mereka. "Bootstrap sangat membantu saya yang baru belajar web development. Tinggal kasih class, jadi deh," ujar seorang peserta bootcamp.</p>
+                    <p>Bootstrap 5 hadir dengan berbagai fitur baru seperti utility classes yang lebih lengkap, dukungan untuk vanilla JavaScript (tanpa jQuery), dan sistem grid yang lebih fleksibel.</p>
+                    <p>Dengan popularitas yang terus meningkat, diprediksi Bootstrap akan tetap menjadi pilihan utama untuk rapid prototyping dan pengembangan website perusahaan di tahun-tahun mendatang.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- GRID UNTUK ARTIKEL + SIDEBAR -->
+    <h2 class="mt-5 mb-4" id="artikelTerkait">Artikel Terkait</h2>
+    <div class="row">
+        <!-- Artikel utama - 8 kolom di komputer, 12 di HP -->
+        <div class="col-lg-8 mb-4">
+            <div class="bg-light p-4 border rounded" id="artikelPanjang">
+                <h3>Perkembangan Teknologi AI di Indonesia 2026</h3>
+                <p class="text-muted">Diposting: 9 Maret 2026 • Oleh: Admin</p>
+                <img src="https://umsb.ac.id/upload/berita/Menelusuri_Perkembangan_Teknologi_Kecerdasan_Buatan.png" class="img-fluid mb-3 rounded" alt="AI Indonesia">
+                <p>Perkembangan kecerdasan buatan (AI) di Indonesia menunjukkan kemajuan signifikan sepanjang tahun 2026. Berbagai startup bermunculan dengan solusi berbasis AI untuk memecahkan masalah sehari-hari masyarakat Indonesia.</p>
+                <p>Sektor yang paling banyak mengadopsi AI adalah fintech, e-commerce, dan layanan kesehatan. Bank-bank besar mulai menggunakan AI untuk deteksi fraud dan layanan customer service otomatis. Sementara di bidang kesehatan, AI digunakan untuk membantu diagnosis penyakit melalui analisis citra medis.</p>
+                <p>Pemerintah melalui Kementerian Komunikasi dan Informatika juga mendorong pengembangan talenta AI melalui berbagai program pelatihan dan beasiswa. "Kami targetkan 50.000 talenta AI siap kerja pada tahun 2027," ujar Menteri Kominfo.</p>
+                <p>Namun tantangan masih ada, terutama terkait regulasi dan etika penggunaan AI. Pemerintah sedang menyusun undang-undang khusus untuk mengatur penggunaan AI di Indonesia.</p>
+                
+                <!-- Grid kecil di dalam artikel (Artikel Lainnya) -->
+                <h4 class="mt-4">Artikel Lainnya</h4>
+                <div class="row">
+                    <div class="col-4">
+                        <a href="#ai1" class="text-decoration-none" data-bs-toggle="modal" data-bs-target="#modalTerkait1">
+                            <div class="bg-white p-2 border rounded text-center">AI di Fintech</div>
+                        </a>
+                    </div>
+                    <div class="col-4">
+                        <a href="#ai2" class="text-decoration-none" data-bs-toggle="modal" data-bs-target="#modalTerkait2">
+                            <div class="bg-white p-2 border rounded text-center">AI di Kesehatan</div>
+                        </a>
+                    </div>
+                    <div class="col-4">
+                        <a href="#ai3" class="text-decoration-none" data-bs-toggle="modal" data-bs-target="#modalTerkait3">
+                            <div class="bg-white p-2 border rounded text-center">Startup AI Indonesia</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sidebar - 4 kolom di komputer, 12 di HP -->
+        <div class="col-lg-4">
+            <!-- Tentang Penulis -->
+            <div class="bg-light text-black p-4 border rounded mb-4" id="tentangPenulis">
+                <h4 class="text-center">Tentang Penulis</h4>
+                <div class="text-center mb-3">
+                    <img src="https://www.scislamicschool.com/uploads/2/6/0/8/26080658/editor/daus-2.jpg?1675907631" alt="Foto Penulis" style="width: 120px; height: 120px; object-fit: cover;">
+                </div>
+                <h5 class="text-center">Muhammad Firdaus Sriyadi</h5>
+                <p class="text-center"><em>"Programmer yang suka belajar"</em></p>
+                <hr class="bg-white">
+                <p><strong>Tentang saya:</strong></p>
+                <ul>
+                    <li>Programmer sedang belajar Bootstrap 5</li>
+                    <li>Suka ngoding dan eksplor teknologi baru</li>
+                    <li>Bercita-cita jadi full-stack developer</li>
+                </ul>
+               
+                <div class="text-center">
+                    <span class="badge bg-light text-dark me-1">#Bootstrap</span>
+                    <span class="badge bg-light text-dark me-1">#HTML</span>
+                    <span class="badge bg-light text-dark">#CSS</span>
+                </div>
+            </div>
+            
+            <!-- Kategori (bisa diklik) -->
+            <div class="bg-warning p-4 border rounded bg-light" id="kategori">
+                <h4>Kategori Berita</h4>
+                <ul class="list-unstyled">
+                    <li class="mb-2">
+                        <a href="#artikelTerkait" class="text-dark text-decoration-none">
+                            <div class="d-flex justify-content-between align-items-center p-2 bg-white rounded">
+                                <span>🏛️ Nasional</span>
+                                <span class="badge bg-primary">12</span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#internasional" class="text-dark text-decoration-none">
+                            <div class="d-flex justify-content-between align-items-center p-2 bg-white rounded">
+                                <span>🌍 Internasional</span>
+                                <span class="badge bg-primary">8</span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#olahraga" class="text-dark text-decoration-none">
+                            <div class="d-flex justify-content-between align-items-center p-2 bg-white rounded">
+                                <span>⚽ Olahraga</span>
+                                <span class="badge bg-primary">5</span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#hiburan" class="text-dark text-decoration-none">
+                            <div class="d-flex justify-content-between align-items-center p-2 bg-white rounded">
+                                <span>🎬 Hiburan</span>
+                                <span class="badge bg-primary">3</span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#teknologi" class="text-dark text-decoration-none">
+                            <div class="d-flex justify-content-between align-items-center p-2 bg-white rounded">
+                                <span>💻 Teknologi</span>
+                                <span class="badge bg-primary">7</span>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL UNTUK ARTIKEL TERKAIT 1 -->
+<div class="modal fade" id="modalTerkait1" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">AI di Fintech Indonesia</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>Industri fintech Indonesia memanfaatkan AI untuk berbagai keperluan:</p>
+                <ul>
+                    <li>Deteksi fraud secara real-time</li>
+                    <li>Chatbot layanan pelanggan 24/7</li>
+                    <li>Analisis kelayakan kredit</li>
+                    <li>Personalisasi produk keuangan</li>
+                </ul>
+                <p>GoPay, OVO, dan Dana telah mengadopsi teknologi ini.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL UNTUK ARTIKEL TERKAIT 2 -->
+<div class="modal fade" id="modalTerkait2" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-success text-white">
+                <h5 class="modal-title">AI di Kesehatan</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>AI merevolusi layanan kesehatan Indonesia:</p>
+                <ul>
+                    <li>Deteksi dini kanker melalui citra radiologi</li>
+                    <li>Rekam medis elektronik pintar</li>
+                    <li>Prediksi wabah penyakit</li>
+                    <li>Asisten dokter virtual</li>
+                </ul>
+                <p>Rumah sakit besar seperti Siloam dan Mayapada mulai mengadopsi.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL UNTUK ARTIKEL TERKAIT 3 -->
+<div class="modal fade" id="modalTerkait3" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-warning">
+                <h5 class="modal-title">Startup AI Indonesia</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>Startup AI Indonesia yang patut diperhatikan:</p>
+                <ul>
+                    <li><strong>Nodeflux</strong> - computer vision</li>
+                    <li><strong>Kata.ai</strong> - conversational AI</li>
+                    <li><strong>Prosa.ai</strong> - natural language processing</li>
+                    <li><strong>Bisa.ai</strong> - AI untuk pendidikan</li>
+                </ul>
+                <p>Mereka berhasil menarik pendanaan dari investor global.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL UNTUK KATEGORI (contoh) -->
+<div class="modal fade" id="modalNasional" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">Berita Nasional</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>12 berita nasional terbaru:</p>
+                <ul>
+                    <li>Pemerintah umumkan kebijakan ekonomi baru</li>
+                    <li>DPR sahkan RUU Perlindungan Data</li>
+                    <li>Program makan siang gratis untuk sekolah</li>
+                    <li>Inflasi Maret 2026 terkendali</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="container-fluid bg-dark text-white text-center p-4 mt-5">
+    <div class="row">
+        <div class="col-md-4 text-start">
+            <h5>Tentang Kami</h5>
+            <p class="small">Portal berita Indonesia yang menyajikan informasi terkini dan terpercaya.</p>
+        </div>
+        <div class="col-md-4 text-start">
+            <h5>Kontak</h5>
+            <p class="small">Email: m.firdaus.sriyadi@gmail.com<br>Telp: 085692748221</p>
+        </div>
+        <div class="col-md-4 text-start">
+            <h5>Follow Me</h5>
+            <p class="small">Facebook | Twitter | Instagram | TikTok</p>
+        </div>
+    </div>
+    <hr class="bg-white">
+    <p>&copy; 2026 Berita Terkini. Dibuat dengan Bootstrap 5 oleh Muhammad Firdaus Sriyadi</p>
+</div>
+
+<!-- Script Bootstrap untuk modal dan komponen interaktif -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Script tambahan untuk navigasi smooth -->
+<script>
+    // Smooth scroll saat klik link navigasi
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if(target) {
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+    
+    // Untuk kategori - menampilkan modal
+    document.querySelectorAll('#kategori a').forEach((link, index) => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            // Tampilkan modal berbeda tergantung kategori
+            if(this.textContent.includes('Nasional')) {
+                new bootstrap.Modal(document.getElementById('modalNasional')).show();
+            } else {
+                // Modal sederhana untuk demo
+                alert('Kategori ' + this.textContent.trim() + ' - Masih dalam pengembangan');
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
